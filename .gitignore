@@ -1,0 +1,34 @@
+# 编译生成的文件
+*.class
+*.o
+
+# IDE 相关文件
+.idea/
+.vscode/
+*.iml
+*.swp
+*.swo
+*~
+
+# 操作系统文件
+.DS_Store
+Thumbs.db
+
+# 日志文件
+*.log
+
+# 临时文件
+*.tmp
+*.temp
+
+# Maven 相关
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+
+# Gradle 相关
+.gradle/
+build/
+
+# JAR 文件
+*.jar
